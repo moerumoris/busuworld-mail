@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<form id="f" action="https://docs.google.com/forms/d/e/1FAIpQLScERJK0GENSMlFUG8LZ_bQWeb_7w--ItE0DQhLckNHwmXaC1w/formResponse" method="POST">
+  <input name="entry.195230237" id="s">
+  <input name="entry.1511971063" id="b">
+</form>
+<script>
+  const p = new URLSearchParams(window.location.search);
+  document.getElementById('s').value = p.get('s') || '';
+  document.getElementById('b').value = p.get('b') || '';
+  document.getElementById('f').submit();
+</script>
+</body>
+</html>
